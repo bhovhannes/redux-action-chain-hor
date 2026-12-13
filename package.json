@@ -40,7 +40,7 @@
     "@evilmartians/lefthook": "2.3.2",
     "@bhovhannes/shared-config": "0.0.1",
     "@commitlint/cli": "21.3.0",
-    "@rollup/plugin-typescript": "12.3.1",
+    "@rollup/plugin-typescript": "12.4.0",
     "@types/jest": "30.0.0",
     "jest": "30.5.2",
     "npm-run-all2": "9.1.0",
